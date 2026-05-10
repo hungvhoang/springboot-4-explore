@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: spring-http
+  http:
+    serviceclient:
+      test:
+        base-url: https://httpbin.org
