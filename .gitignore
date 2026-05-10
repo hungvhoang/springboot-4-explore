@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.log
+
+# Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+**/build/
+!**/src/main/**/build/
+!**/src/test/**/build/
